@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hammed//Goofy Moving Invite//EN
+BEGIN:VEVENT
+SUMMARY:⚔️ Operation: Help Hammed Move Before His Back Gives Up ⚔️
+DTSTART;TZID=America/Chicago:20260321T100000
+DTEND;TZID=America/Chicago:20260321T150000
+LOCATION:Hammed's Current Realm
+DESCRIPTION:HEAR YE\, HEAR YE!\n\nA noble quest has begun. The kingdom's m
+ ost cumbersome furniture must be transported across dangerous lands (down
+  the hall and into a truck).\n\nSnacks\, pizza\, and eternal Friendship
+  Points await the brave.\n\nSCHEDULE OF GLORY:\n10:00 AM - Arrival &
+  Strategy\n10:30 AM - Lifting of the Heavy Stuff\n1:00 PM - Pizza
+  Diplomacy\n3:00 PM - Victory Celebration (Collapsing on the
+  floor)\n\nRULES OF ENGAGEMENT:\n1. Complaining is legally allowed\, but
+  it MUST be funny.\n2. Failure to attend may result in Hammed attempting
+  to move a couch alone\, which scientists have confirmed is a terrible
+  idea.\n\nWARNING: Box contents may include "Probably Heavy" items and
+  "Hammed's Regrets".\n\nRSVP Options (All mean Yes):\n- YES: I will
+  heroically help move things\n- ALSO YES: I will arrive slightly later
+  but still help\n- YES BUT DRAMATICALLY: I will show up and complain
+  while helping
+END:VEVENT
+END:VCALENDAR
